@@ -5,7 +5,7 @@ import {
   hostPort,
   runConnectLoop,
   type HostLike,
-} from 'astra-dsh-messaging-core'
+} from '@astra-lab-group/astra-dsh-messaging-core'
 import { DiscordAdapter } from './discord.js'
 
 export interface ContextLike {

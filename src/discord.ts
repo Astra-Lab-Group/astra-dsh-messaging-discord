@@ -6,7 +6,7 @@
  * messages and hands them to the messaging core on poll; it keeps no session.
  */
 
-import type { InboundMessage, PlatformAdapter } from 'astra-dsh-messaging-core'
+import type { InboundMessage, PlatformAdapter } from '@astra-lab-group/astra-dsh-messaging-core'
 
 export interface DiscordOptions {
   /** Bot token. Never logged. */
